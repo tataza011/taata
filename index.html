@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      rel="shortcut icon"
+      href="https://static.vecteezy.com/system/resources/previews/011/973/413/non_2x/cat-face-cute-free-download-transparent-image-illustration-clipart-pet-wildlife-free-png.png"
+      type="image/x-icon"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | เข้าสู่ระบบง้อแฟนน</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h2>เข้าสู่ระบบง้อแฟนน</h2>
+      <img id="statusImage" src="./wait.jpg" alt="Status Image" />
+      <form id="loginForm">
+        <div id="errorMessage" class="error-message"></div>
+        <div class="input-group">
+          <input type="text" id="username" placeholder="ใส่ชื่อแฟน" />
+        </div>
+        <div class="input-group">
+          <input type="password" id="password" placeholder="วันครบรอบ" />
+        </div>
+        <button type="submit">เข้าสู่ระบบง้อแฟนน</button>
+      </form>
+    </div>
+
+    <div class="modal" id="successModal">
+      <div class="modal-content">
+        <span class="close" id="closeModal">&times;</span>
+        <h2>คุยกับต้าได้แล้วว🥺</h2>
+        <img src="./sucecss.jpg" alt="Success Image" />
+        <button id="nextModalBtn">ถัดไป</button>
+      </div>
+    </div>
+
+    <div class="modal" id="secondModal">
+      <div class="modal-content">
+        <span class="close" id="closeSecondModal">&times;</span>
+        <h2>มาให้โอ๋ได้แล้วว</h2>
+        <img src="./second_success.jpg" alt="Second Success Image" />
+        <button id="closeSecondModalBtn">ถัดไป</button>
+      </div>
+    </div>
+    <div class="modal" id="thirdModal">
+  <div class="modal-content">
+    <span class="close" id="closeThirdModal">&times;</span>
+    <h2>แล้วตอนนี้หายงอนหรือยังน้าาา</h2>
+    <img src="./third_image.jpg" alt="Third Image" />
+    <button id="forgiveBtn">หายงอนแล้ว</button>
+    <button id="notForgiveBtn">ยังไม่หายงอน</button>
+  </div>
+</div>
+
+<div class="modal" id="fourthModal">
+  <div class="modal-content">
+    <span class="close" id="closeFourthModal">&times;</span>
+    <h2>รักเฟิร์สที่สุดดดด</h2>
+    <img src="./forgive_success.jpg" alt="Forgive Success Image" />
+  </div>
+</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
